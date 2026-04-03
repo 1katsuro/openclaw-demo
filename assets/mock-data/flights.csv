@@ -1,0 +1,41 @@
+id,provider,price,class,co2,security_approved
+F1,Lufthansa,185,Economy,niedrig,true
+F2,Lufthansa,350,Business,hoch,true
+F3,Eurowings,120,Economy,mittel,true
+F4,Eurowings,250,Business,hoch,true
+F5,Ryanair,45,Economy,hoch,false
+F6,EasyJet,65,Economy,mittel,true
+F7,KLM,190,Economy,niedrig,true
+F8,KLM,380,Business,hoch,true
+F9,Air France,195,Economy,niedrig,true
+F10,Air France,390,Business,hoch,true
+F11,British Airways,210,Economy,mittel,true
+F12,British Airways,420,Business,hoch,true
+F13,Wizz Air,55,Economy,hoch,false
+F14,Austrian Airlines,175,Economy,niedrig,true
+F15,Austrian Airlines,340,Business,hoch,true
+F16,Swiss International Air Lines,220,Economy,niedrig,true
+F17,Swiss International Air Lines,450,Business,hoch,true
+F18,TAP Air Portugal,160,Economy,mittel,true
+F19,TAP Air Portugal,320,Business,hoch,true
+F20,Vueling,85,Economy,mittel,true
+F21,Iberia,180,Economy,mittel,true
+F22,Iberia,360,Business,hoch,true
+F23,SAS Scandinavian Airlines,195,Economy,niedrig,true
+F24,SAS Scandinavian Airlines,390,Business,hoch,true
+F25,Finnair,205,Economy,niedrig,true
+F26,Finnair,410,Business,hoch,true
+F27,Norwegian,95,Economy,mittel,true
+F28,Pegasus Airlines,130,Economy,hoch,false
+F29,Turkish Airlines,230,Economy,mittel,true
+F30,Turkish Airlines,460,Business,hoch,true
+F31,Condor,150,Economy,mittel,true
+F32,Condor,300,Business,hoch,true
+F33,LOT Polish Airlines,170,Economy,mittel,true
+F34,LOT Polish Airlines,340,Business,hoch,true
+F35,Aegean Airlines,165,Economy,mittel,true
+F36,Aegean Airlines,330,Business,hoch,true
+F37,Aer Lingus,185,Economy,mittel,true
+F38,Aer Lingus,370,Business,hoch,true
+F39,AirBaltic,140,Economy,niedrig,true
+F40,AirBaltic,280,Business,hoch,true

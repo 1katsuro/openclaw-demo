@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw Showcase</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%93%A5%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- Notification Toast -->
+<div class="notification-toast" id="notification">
+    <div class="notification-icon">🦀</div>
+    <div class="notification-content">
+        <strong>OpenClaw</strong>
+        <span id="notificationText">Analysing incoming email...</span>
+    </div>
+</div>
+
+<!-- Email Client -->
+<div class="email-client">
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-brand">
+            <div class="top-bar-brand-icon">✉</div>
+            Mail
+        </div>
+        <div class="top-bar-nav">
+            <a class="top-bar-nav-item active">Mail</a>
+            <a class="top-bar-nav-item">Files</a>
+        </div>
+        <div class="top-bar-spacer"></div>
+        <div class="top-bar-right">
+            <div class="position-relative">
+                <button class="top-bar-icon-btn" title="Settings" onclick="toggleSettings()" id="settingsBtn">
+                    <span aria-hidden="true">⚙️</span></button>
+                <div class="settings-tooltip" id="settingsMenu">
+                    <div class="settings-tooltip-item" onclick="toggleSession()">toggle Session</div>
+                    <div class="settings-divider"></div>
+                    <div class="settings-tooltip-item" onclick="goToNextStep()">Next Step</div>
+                    <div class="settings-divider"></div>
+                    <div class="settings-tooltip-item" onclick="resetDemo(); toggleSettings();">Reset Demo</div>
+                </div>
+            </div>
+            <div class="top-bar-avatar" title="Max Mustermann">U</div>
+        </div>
+    </div>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+        <button class="toolbar-btn toolbar-btn-primary">✉️ New Email</button>
+        <div class="search-wrapper">
+            <span class="search-icon">🔍</span>
+            <input type="text" class="search-bar" placeholder="Search emails...">
+        </div>
+    </div>
+
+    <div class="main-content">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-section-label">Folders</div>
+            <div class="sidebar-item active">
+                <span class="sidebar-icon">📥</span> Inbox
+                <span class="sidebar-badge" id="inboxCountBadge">4</span>
+            </div>
+            <div class="sidebar-item"><span class="sidebar-icon">⭐</span> Starred</div>
+            <div class="sidebar-item"><span class="sidebar-icon">📤</span> Sent</div>
+            <div class="sidebar-item"><span class="sidebar-icon">📝</span> Drafts <span class="sidebar-count">2</span></div>
+            <div class="sidebar-item"><span class="sidebar-icon">📦</span> Archive</div>
+            <div class="sidebar-item"><span class="sidebar-icon">🗑️</span> Trash</div>
+            <div class="sidebar-divider"></div>
+            <div class="sidebar-section-label">Labels</div>
+            <div class="sidebar-item"><span class="label-dot label-dot--urgent"></span> Urgent</div>
+            <div class="sidebar-item"><span class="label-dot label-dot--project"></span> Project</div>
+            <div class="sidebar-item"><span class="label-dot label-dot--hr"></span> HR / Policies</div>
+            <div class="sidebar-bottom">
+                <div class="sidebar-item">
+                    <span class="sidebar-icon">🦀</span> OpenClaw
+                    <span class="sidebar-ai-badge">AI</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Email List -->
+        <div class="email-list">
+            <div class="email-list-header">
+                Inbox
+                <span class="email-list-header-count" id="emailListCount">4 Messages</span>
+            </div>
+            <div class="email-item active unread" id="emailItem-rejection" onclick="showEmail('rejection')">
+                <!-- populated from budgetRejectionEmail in src/data/emails.js -->
+            </div>
+            <div class="email-item" id="emailItem-policy" onclick="showEmail('policy')">
+                <!-- populated from travelPolicyEmail in src/data/emails.js -->
+            </div>
+            <div class="email-item" id="emailItem-anna">
+                <div class="email-item-sender">Anna Berger <span class="email-item-time">1.12.2025</span></div>
+                <div class="email-item-subject">Quarterly Report Q4</div>
+                <div class="email-item-preview">Please find the final report for...</div>
+            </div>
+            <div class="email-item" id="emailItem-it">
+                <div class="email-item-sender">IT Support <span class="email-item-time">23.6.2023</span></div>
+                <div class="email-item-subject">Password Reset Successful</div>
+                <div class="email-item-preview">Your password has been successfully...</div>
+            </div>
+        </div>
+
+        <!-- Email View -->
+        <div class="email-view" id="emailView">
+            <!-- EMAIL: Rejection + OpenClaw — rendered from src/data/emails.js -->
+        </div>
+
+        <!-- Intelligence Panel -->
+        <div class="intel-panel" id="intelPanel">
+            <div class="intel-panel-header">
+                <div class="intel-panel-logo">🦀</div>
+                <div>
+                    <div class="intel-panel-title">OpenClaw Intelligence</div>
+                    <div class="intel-panel-subtitle">Data Sources & Verification</div>
+                </div>
+                <button class="intel-panel-close" onclick="toggleIntelPanel()">✕</button>
+            </div>
+
+            <div class="intel-panel-body">
+
+            <!-- Content will be dynamically rendered by renderIntelPanel() -->
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Status Bar -->
+    <div class="status-bar">
+        <span><span class="status-bar-dot"></span> Connected</span>
+        <span>|</span>
+        <span id="statusMailboxCount">4 Messages · 1 unread</span>
+        <span id="statusIntegrations" class="status-integrations-hidden">| 🗃️ Database: flights · hotels</span>
+        <span class="ml-auto">🦀 OpenClaw active</span>
+    </div>
+</div>
+
+<script src="/openclaw-config.js"></script>
+<script type="module" src="src/app.js"></script>
+
+</body>
+</html>

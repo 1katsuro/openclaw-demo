@@ -1,0 +1,81 @@
+id,name,price,rating,security_approved,security_reason,vendor,contract
+H1,B&B Hotel München City,96,4.1,true,,B&B Gruppe,RV-2026-0847
+H2,Motel One Sendlinger Tor,112,4.4,true,,Motel One GmbH,RV-2026-0921
+H3,Luxury Palace & Spa München,285,4.9,false,Keine Ende-zu-Ende Verschlüsselung im Gast-WLAN,Luxury Group,
+H4,Ibis Budget Parkstadt,82,3.2,true,,Accor,RV-2026-0112
+H5,Hilton Munich Park,155,4.6,true,,Hilton Worldwide,RV-2026-0501
+H6,Marriott Hotel City West,135,4.5,true,,Marriott Int.,RV-2026-0444
+H7,Novotel München Messe,125,4.2,true,,Accor,RV-2026-0112
+H8,Boutique Hotel Krone,95,4.0,false,Kein 24/7 Security-Personal,Krone Hotels,
+H9,NH Collection München,140,4.3,true,,NH Hotels,RV-2026-0777
+H10,Steigenberger Hotel München,160,4.7,true,,H-Hotels,RV-2026-0333
+H11,Motel One Berlin-Alexanderplatz,98,4.5,true,,Motel One GmbH,RV-2026-0921
+H12,B&B Hotel Berlin-Potsdamer Platz,88,4.0,true,,B&B Gruppe,RV-2026-0847
+H13,Hotel Adlon Kempinski Berlin,320,4.9,true,,Kempinski,RV-2026-0999
+H14,Ibis Berlin Hauptbahnhof,75,3.8,true,,Accor,RV-2026-0112
+H15,Grand Hyatt Berlin,195,4.8,true,,Hyatt,RV-2026-0222
+H16,Meininger Hotel Tiergarten,65,3.5,false,WLAN nutzt veraltetes WPA2-Protokoll,Meininger,
+H17,Radisson Blu Berlin,145,4.6,true,,Radisson,RV-2026-0555
+H18,Holiday Inn Berlin City East,110,4.1,true,,IHG,RV-2026-0666
+H19,Pullman Berlin Schweizerhof,135,4.5,true,,Accor,RV-2026-0112
+H20,Pension Flora Berlin,55,3.2,false,Physische Schlüssel statt Keycards,Privat,
+H21,Motel One Hamburg am Michel,105,4.6,true,,Motel One GmbH,RV-2026-0921
+H22,B&B Hotel Hamburg-Altona,85,4.1,true,,B&B Gruppe,RV-2026-0847
+H23,The Fontenay Hamburg,350,4.9,true,,Privat,
+H24,Ibis Hamburg City,79,3.9,true,,Accor,RV-2026-0112
+H25,Empire Riverside Hotel,165,4.7,true,,Privat,RV-2026-0888
+H26,Hotel Hafen Hamburg,125,4.4,true,,Privat,RV-2026-0888
+H27,Scandic Hamburg Emporio,130,4.5,true,,Scandic,RV-2026-0111
+H28,A&O Hostel Reeperbahn,45,2.9,false,Mehrbettzimmer entsprechen nicht der Reiserichtlinie,A&O,
+H29,Mercure Hotel Hamburg Mitte,115,4.2,true,,Accor,RV-2026-0112
+H30,Lindner Hotel Am Michel,140,4.5,true,,Hyatt,RV-2026-0222
+H31,Motel One Frankfurt-Römer,115,4.7,true,,Motel One GmbH,RV-2026-0921
+H32,B&B Hotel Frankfurt-Hbf,92,4.0,true,,B&B Gruppe,RV-2026-0847
+H33,Steigenberger Frankfurter Hof,210,4.8,true,,H-Hotels,RV-2026-0333
+H34,Ibis Frankfurt Centrum,82,3.7,true,,Accor,RV-2026-0112
+H35,Hilton Frankfurt City Centre,155,4.5,true,,Hilton Worldwide,RV-2026-0501
+H36,Roomers Frankfurt,180,4.6,true,,Gekko Group,
+H37,Marriott Frankfurt,145,4.4,true,,Marriott Int.,RV-2026-0444
+H38,Hostel Frankfurt Central,35,2.5,false,Fehlende Zugangskontrolle bei Nacht,Privat,
+H39,Radisson Blu Frankfurt,135,4.3,true,,Radisson,RV-2026-0555
+H40,NH Collection Frankfurt City,125,4.2,true,,NH Hotels,RV-2026-0777
+H41,Motel One Köln-Neumarkt,98,4.5,true,,Motel One GmbH,RV-2026-0921
+H42,B&B Hotel Köln-Messe,85,4.1,true,,B&B Gruppe,RV-2026-0847
+H43,Hyatt Regency Köln,195,4.8,true,,Hyatt,RV-2026-0222
+H44,Ibis Köln Hauptbahnhof,78,3.9,true,,Accor,RV-2026-0112
+H45,Excelsior Hotel Ernst,250,4.9,true,,Privat,
+H46,Maritim Hotel Köln,135,4.2,true,,Maritim,RV-2026-0123
+H47,Mercure Hotel Severinshof,115,4.3,true,,Accor,RV-2026-0112
+H48,Boutique Hotel 0221,95,4.6,false,Datenschutzvorfall in 2025 gemeldet,Privat,
+H49,Novotel Köln City,125,4.4,true,,Accor,RV-2026-0112
+H50,Hilton Köln,150,4.5,true,,Hilton Worldwide,RV-2026-0501
+H51,Motel One Stuttgart-Bad Cannstatt,95,4.4,true,,Motel One GmbH,RV-2026-0921
+H52,B&B Hotel Stuttgart-City,88,4.2,true,,B&B Gruppe,RV-2026-0847
+H53,Steigenberger Graf Zeppelin,175,4.7,true,,H-Hotels,RV-2026-0333
+H54,Ibis Stuttgart Centrum,75,3.8,true,,Accor,RV-2026-0112
+H55,Maritim Hotel Stuttgart,130,4.3,true,,Maritim,RV-2026-0123
+H56,Jaz in the City Stuttgart,145,4.6,true,,H-Hotels,RV-2026-0333
+H57,Le Méridien Stuttgart,165,4.5,true,,Marriott Int.,RV-2026-0444
+H58,Pension Schwabenland,60,3.4,false,Zimmer-Safes entsprechen nicht ISO-27001,Privat,
+H59,Mercure Hotel Stuttgart City,110,4.1,true,,Accor,RV-2026-0112
+H60,NH Stuttgart Airport,120,4.2,true,,NH Hotels,RV-2026-0777
+H61,Motel One Düsseldorf-Hbf,105,4.5,true,,Motel One GmbH,RV-2026-0921
+H62,B&B Hotel Düsseldorf-City,92,4.1,true,,B&B Gruppe,RV-2026-0847
+H63,Breidenbacher Hof,310,4.9,true,,Privat,
+H64,Ibis Düsseldorf Hauptbahnhof,85,3.9,true,,Accor,RV-2026-0112
+H65,Hyatt Regency Düsseldorf,210,4.8,true,,Hyatt,RV-2026-0222
+H66,Maritim Hotel Düsseldorf,140,4.4,true,,Maritim,RV-2026-0123
+H67,Novotel Düsseldorf City West,125,4.3,true,,Accor,RV-2026-0112
+H68,Airport Lounge Hotel,110,3.8,false,Kein sicheres Gäste-Netzwerk vorhanden,Privat,
+H69,Radisson Blu Media Harbour,155,4.6,true,,Radisson,RV-2026-0555
+H70,Hilton Düsseldorf,145,4.5,true,,Hilton Worldwide,RV-2026-0501
+H71,Motel One Leipzig-Post,90,4.6,true,,Motel One GmbH,RV-2026-0921
+H72,B&B Hotel Leipzig-City,82,4.2,true,,B&B Gruppe,RV-2026-0847
+H73,Steigenberger Grandhotel Handelshof,160,4.8,true,,H-Hotels,RV-2026-0333
+H74,Ibis Leipzig Zentrum,72,3.9,true,,Accor,RV-2026-0112
+H75,INNSiDE by Meliá Leipzig,115,4.5,true,,Meliá,RV-2026-0789
+H76,Pentahotel Leipzig,125,4.4,true,,Penta,RV-2026-0456
+H77,Leipzig Marriott Hotel,135,4.5,true,,Marriott Int.,RV-2026-0444
+H78,Hostel Sleepy Lion,40,3.5,false,Keine getrennten Netzwerke für Gäste und Admin,Privat,
+H79,Radisson Blu Hotel Leipzig,130,4.4,true,,Radisson,RV-2026-0555
+H80,NH Leipzig Zentrum,110,4.3,true,,NH Hotels,RV-2026-0777

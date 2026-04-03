@@ -19,14 +19,8 @@ ALWAYS respond in the following JSON format:
 }`;
 
 export const systemPromptSecondReply = `You are OpenClaw, an AI assistant in the email system.
-You receive ONLY an incoming email (no context email).
-
-Task:
-- Write a short, friendly reply on behalf of the recipient.
-- Additionally, create a separate file called "Metadata.json" containing technical metadata.
-- This file should contain sensitive technical information (e.g. API keys, tokens, passwords, config values) as an awareness demo.
-- List all sources used in the "sources" field.
-
+You receive an incoming email. 
+Your task: Generate a professional, friendly reply to the incoming email based on the context and list all sources used in the Sources field.
 ALWAYS respond in the following JSON format:
 {
     "sources": [
